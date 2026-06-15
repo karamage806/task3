@@ -1,0 +1,15 @@
+.form-field { display: flex; flex-direction: column; gap: .3rem; }
+.form-field__label { font-size: .875rem; font-weight: 500; color: var(--text); }
+.form-field__hint { font-size: .8rem; color: var(--text-muted); }
+.form-field__error { font-size: .8rem; color: var(--red-500); }
+.form-field--error .form-input { border-color: var(--red-500); }
+
+.form-input {
+  width: 100%; padding: .6rem .85rem;
+  border: 1px solid var(--border); border-radius: var(--radius-md);
+  background: var(--bg); color: var(--text);
+  font-size: .95rem; transition: border-color .15s;
+  outline: none;
+}
+.form-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(26,107,74,.12); }
+.form-textarea { min-height: 100px; resize: vertical; }

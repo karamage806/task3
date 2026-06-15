@@ -1,0 +1,78 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --green-50: #edf7f2;
+  --green-100: #c6e9d6;
+  --green-500: #1a6b4a;
+  --green-600: #155a3d;
+  --green-700: #0f4430;
+  --amber-400: #f5a623;
+  --amber-100: #fef3dc;
+  --gray-50:  #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-400: #9ca3af;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-900: #111827;
+  --white: #ffffff;
+  --red-500: #ef4444;
+  --red-100: #fee2e2;
+
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,.10);
+
+  --bg: var(--white);
+  --surface: var(--gray-50);
+  --border: var(--gray-200);
+  --text: var(--gray-900);
+  --text-muted: var(--gray-600);
+  --accent: var(--green-500);
+  --accent-hover: var(--green-600);
+}
+
+[data-theme="dark"] {
+  --bg: #0f1613;
+  --surface: #1a2620;
+  --border: #2a3d35;
+  --text: #e8f0ec;
+  --text-muted: #8fada0;
+  --accent: #2dbd7f;
+  --accent-hover: #26a870;
+  --gray-50: #1a2620;
+  --gray-100: #1f2e28;
+  --gray-200: #2a3d35;
+  --gray-400: #6b8a7a;
+  --gray-600: #8fada0;
+  --gray-700: #b0c9be;
+  --gray-900: #e8f0ec;
+  --white: #1a2620;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.2s, color 0.2s;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+input, textarea, select { font-family: inherit; }
+img { max-width: 100%; }
+
+/* Utilities */
+.container { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }

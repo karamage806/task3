@@ -1,0 +1,14 @@
+.profile-page { padding: 2.5rem 0 4rem; }
+.profile-title { font-family: var(--font-display); font-size: 2rem; margin-bottom: 2rem; }
+.profile-grid { display: grid; grid-template-columns: 220px 1fr; gap: 2.5rem; align-items: start; }
+.profile-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.75rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+.profile-avatar-wrap { display: flex; flex-direction: column; align-items: center; gap: .6rem; }
+.profile-avatar { width: 96px !important; height: 96px !important; font-size: 2.5rem !important; }
+.avatar-upload-label { font-size: .8rem; color: var(--accent); cursor: pointer; font-weight: 500; }
+.avatar-upload-label:hover { text-decoration: underline; }
+.profile-role-badge { background: var(--green-50); color: var(--accent); border: 1px solid var(--green-100); border-radius: 999px; padding: .25rem .75rem; font-size: .78rem; font-weight: 600; text-transform: capitalize; }
+.profile-form { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.75rem; display: flex; flex-direction: column; gap: 1.25rem; }
+
+@media (max-width: 700px) {
+  .profile-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,35 @@
+.dash-page { padding: 2.5rem 0 4rem; }
+.dash-loading { padding: 4rem 0; text-align: center; color: var(--text-muted); }
+.dash-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem; }
+.dash-header h1 { font-family: var(--font-display); font-size: 1.75rem; }
+
+.dash-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 2rem; }
+.stat-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; border-top: 3px solid var(--accent-color, var(--accent)); }
+.stat-card__value { font-size: 2rem; font-weight: 700; font-family: var(--font-display); }
+.stat-card__label { font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); margin-top: .25rem; }
+
+.dash-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 2rem; }
+.chart-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; }
+.chart-card h2 { font-size: 1rem; font-weight: 600; margin-bottom: 1rem; }
+
+.dash-section { margin-bottom: 2rem; }
+.dash-section h2 { font-size: 1.1rem; font-weight: 600; margin-bottom: 1rem; }
+.dash-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.dash-table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+.dash-table th { background: var(--surface); padding: .75rem 1rem; text-align: left; font-weight: 600; color: var(--text-muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; }
+.dash-table td { padding: .75rem 1rem; border-top: 1px solid var(--border); }
+.dash-table tr:hover td { background: var(--surface); }
+
+.badge { display: inline-block; padding: .2rem .6rem; border-radius: 999px; font-size: .75rem; font-weight: 600; text-transform: capitalize; }
+.badge--pending { background: var(--amber-100); color: #92650a; }
+.badge--confirmed { background: var(--green-100); color: var(--green-700); }
+.badge--completed { background: #e0f2fe; color: #0369a1; }
+.badge--cancelled { background: var(--red-100); color: #991b1b; }
+.badge--success { background: var(--green-100); color: var(--green-700); }
+.badge--neutral { background: var(--gray-100); color: var(--gray-600); }
+
+@media (max-width: 900px) {
+  .dash-stats { grid-template-columns: repeat(2, 1fr); }
+  .dash-charts { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) { .dash-stats { grid-template-columns: 1fr 1fr; } }

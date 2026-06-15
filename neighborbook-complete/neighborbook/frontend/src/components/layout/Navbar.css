@@ -1,0 +1,46 @@
+.navbar {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.navbar__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 60px;
+}
+.navbar__brand { display: flex; align-items: center; gap: .5rem; font-weight: 600; font-size: 1.05rem; }
+.navbar__logo {
+  width: 32px; height: 32px; border-radius: 8px;
+  background: var(--accent); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 1.1rem;
+}
+.navbar__links { display: flex; align-items: center; gap: 1.25rem; }
+.navbar__links a { color: var(--text-muted); font-size: .9rem; transition: color .15s; }
+.navbar__links a:hover { color: var(--accent); }
+.theme-toggle { background: none; border: none; font-size: 1.1rem; cursor: pointer; padding: 4px; }
+.navbar__hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; padding: 4px; }
+.navbar__hamburger span { display: block; width: 22px; height: 2px; background: var(--text); border-radius: 2px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; border: none; border-radius: var(--radius-md); font-weight: 500; cursor: pointer; transition: background .15s, opacity .15s; text-decoration: none; }
+.btn--primary { background: var(--accent); color: #fff; }
+.btn--primary:hover { background: var(--accent-hover); }
+.btn--ghost { background: transparent; color: var(--text-muted); border: 1px solid var(--border); }
+.btn--ghost:hover { border-color: var(--accent); color: var(--accent); }
+.btn--sm { padding: .35rem .85rem; font-size: .85rem; }
+.btn--md { padding: .6rem 1.2rem; font-size: .95rem; }
+.btn--lg { padding: .75rem 1.75rem; font-size: 1rem; }
+.btn--full { width: 100%; }
+.btn--danger { background: var(--red-500); color: #fff; }
+
+@media (max-width: 768px) {
+  .navbar__hamburger { display: flex; }
+  .navbar__links {
+    display: none; flex-direction: column; align-items: flex-start;
+    position: absolute; top: 60px; left: 0; right: 0;
+    background: var(--bg); border-bottom: 1px solid var(--border);
+    padding: 1rem 1.5rem; gap: .75rem;
+  }
+  .navbar__links--open { display: flex; }
+}
